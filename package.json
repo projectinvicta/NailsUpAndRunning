@@ -1,0 +1,50 @@
+{
+  "name": "ToolShare",
+  "version": "0.0.0",
+  "description": "A basic nails application",
+  "main": "server.js",
+  "type": "module",
+  "bin": "./bin/start.sh",
+  "scripts": {
+    "test": "vitest run",
+    "start": "vite build && node bin/server.js ",
+    "build": "vite build",
+    "rollout": "NAME=$npm_package_name ./bin/rollout.sh",
+    "promote": "./bin/promote.sh"
+  },
+  "author": "",
+  "license": "BSD",
+  "bugs": {
+    "url": "https://github.com/stantonwjones/nails-boilerplate/issues"
+  },
+  "config": {
+    "mongodbMemoryServer": {
+      "version": "latest"
+    }
+  },
+  "dependencies": {
+    "@mui/icons-material": "^7.3.1",
+    "@mui/material": "^7.3.1",
+    "@vitejs/plugin-legacy": "^6.1.1",
+    "@vitejs/plugin-react": "^4.7.0",
+    "nails-boilerplate": ">=1.1.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-router-dom": "^7.7.0",
+    "sequelize": "^6.37.7",
+    "vite": "^6.3.5",
+    "recharts": "2.15.2",
+    "sonner": "2.0.3",
+    "tailwind-merge": "3.2.0",
+    "tw-animate-css": "1.3.8",
+    "@tailwindcss/vite": "4.1.12",
+    "tailwindcss": "4.1.12",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/types": "^7.4.5",
+    "vaul": "1.1.2"
+  },
+  "devDependencies": {
+    "vitest": "^3.2.4"
+  }
+}
